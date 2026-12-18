@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>California Dream Trip 2026</title>
+<style>
+:root{--bg:#fbf8f3;--fg:#1d1b18;--mu:#6f675d;--card:#fff;--ac:#c2410c;--bd:#e6dfd4;--sf:#0e7490;--la:#b45309;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#15130f;--fg:#f1ece4;--mu:#a39a8d;--card:#1f1c17;--ac:#fb923c;--bd:#352f27;--sf:#22d3ee;--la:#fbbf24}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,-apple-system,sans-serif;max-width:640px;margin-inline:auto;padding:12px}
+.nav{display:flex;gap:6px;overflow-x:auto;padding:8px 0;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5}
+.nav button{flex:none;border:1px solid var(--bd);background:var(--card);color:var(--fg);border-radius:10px;padding:6px 10px;font:inherit;font-size:13px;border-bottom:3px solid var(--bd)}
+.nav button.SF{border-bottom-color:var(--sf)}.nav button.LA{border-bottom-color:var(--la)}
+.nav button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+.hero{background:linear-gradient(135deg,#f97316 0%,#ec4899 55%,#0ea5e9 100%);color:#fff;border-radius:20px;padding:26px 16px;text-align:center;margin:6px 0 12px;text-shadow:0 1px 6px rgba(0,0,0,.25)}
+.hero .em{font-size:32px;letter-spacing:6px}.hero h1{font-size:28px;line-height:1.15;margin:10px 0 4px}.hero p{margin:4px 0;font-size:15px}.hero .sm{font-size:13px;opacity:.95}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:12px;margin:10px 0}
+h2{font-size:16px;margin:14px 2px 6px}
+.mom{display:flex;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--bd)}.mom:first-of-type{border-top:0}.mom .e{font-size:30px}.mom b{display:block}.mom span{color:var(--mu);font-size:13px}
+.seg{border-left:5px solid var(--sf);padding:6px 0 6px 12px;margin:10px 0}.seg.LA{border-color:var(--la)}.seg.RD{border-color:var(--ac)}.seg b{display:block}.seg span{color:var(--mu);font-size:13px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips span{background:var(--bg);border:1px solid var(--bd);border-radius:99px;padding:4px 10px;font-size:13px}
+.row{display:flex;gap:10px;padding:8px 0;border-top:1px solid var(--bd)}.row:first-of-type{border-top:0}
+.tm{flex:none;width:48px;font-weight:600;color:var(--ac);font-size:13px}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:99px;color:#fff;margin-right:6px}
+.tag.SF{background:var(--sf)}.tag.LA{background:var(--la)}.dr{font-size:12px;color:var(--mu);margin-top:4px}
+.foot{text-align:center;color:var(--mu);margin:16px 0}ul{padding-left:18px;margin:6px 0}li{margin:3px 0}
+</style></head><body>
+<div class="nav" id="nav"></div><div id="v"></div>
+<script>
+const D=[
+["Dec 25","SF","Christmas · Arrival 🎄","",[
+["16:30","Land at SFO"],["18:30","Check in at the hotel"],["19:30","Short walk, rest, chill"]]],
+["Dec 26","SF","Golden Gate","",[
+["09:30","Golden Gate Bridge + Battery Spencer viewpoint"],["12:00","Crissy Field, Palace of Fine Arts"],["14:00","Fisherman’s Wharf, Pier 39"],["17:00","Sunset walk on the Embarcadero, dinner at the Ferry Building"]]],
+["Dec 27","SF","Alcatraz + old San Francisco","",[
+["08:30","Alcatraz (book ahead)"],["13:00","Lunch in North Beach, Chinatown"],["14:30","Coit Tower, Lombard Street"],["16:30","Painted Ladies at Alamo Square"]]],
+["Dec 28","SF","Muir Woods + Sausalito","SF → Muir Woods ~45 min",[
+["09:00","Muir Woods redwoods (reserve ahead)"],["12:00","Lunch in Sausalito"],["14:30","Marin Headlands viewpoints"],["17:30","Back in SF, dinner in the Mission"]]],
+["Dec 29","SF","Silicon Valley","SF → Palo Alto ~50 min",[
+["10:00","Stanford campus"],["12:00","Lunch in Palo Alto"],["13:30","Computer History Museum"],["15:30","Apple Park Visitor Center"],["17:30","Drive back, dinner in SF"]]],
+["Dec 30","SF","Napa + Sonoma","SF → Sonoma ~1 h 15 · Napa → SF ~1 h 30",[
+["09:30","Sonoma Plaza"],["12:00","Lunch in Yountville or Napa"],["14:00","Scenic Napa Valley drive, Oxbow Public Market (wine tasting optional)"],["17:00","Back in SF, early dinner"]]],
+["Dec 31","SF","New Year’s Eve 🎆","",[
+["10:00","Brunch"],["11:30","Lands End + Sutro Baths"],["14:30","Golden Gate Park: Japanese Tea Garden"],["17:30","Rest, NYE dinner (book ahead)"],["21:30","Embarcadero for the midnight fireworks (confirm 2026 details)"],["00:30","Rideshare back to the hotel"]]],
+["Jan 1","SF","Road trip to LA + outlet 🛍️","SF → Monterey 2.5 h · Monterey → Camarillo ~5 h · Camarillo → LA ~1 h",[
+["09:30","Check out, breakfast, hit the road"],["12:30","Monterey + Carmel, lunch"],["15:00","US-101 south via Santa Barbara"],["18:30","Camarillo Premium Outlets: Polo Ralph Lauren, BOSS, Prada (check Jan 1 hours)"],["20:30","Arrive in LA, check in"]]],
+["Jan 2","LA","Beaches: Venice + Santa Monica 🌴","",[
+["10:00","Venice Beach, canals"],["13:00","Lunch, Third Street Promenade"],["15:30","Santa Monica Pier"],["17:00","Sunset at Palisades Park"]]],
+["Jan 3","LA","Hollywood + Griffith 🎬","",[
+["09:00","Walk of Fame, TCL Chinese Theatre"],["13:30","Hike to a Hollywood Sign viewpoint"],["16:30","Griffith Observatory at sunset"],["19:30","Dinner in Koreatown"]]],
+["Jan 4","LA","Malibu 🌊","LA → Malibu ~1 h",[
+["09:30","Pacific Coast Highway north"],["10:30","Point Dume"],["12:30","Seafood lunch in Malibu"],["14:30","El Matador Beach"],["17:00","Sunset on the coast, dinner"]]],
+["Jan 5","LA","Birthday day 🎂","LA → Disneyland ~45–75 min · Universal ~30–50 min",[
+["08:00","Theme park: Disneyland or Universal Studios Hollywood (book tickets ahead)"],["13:00","Lunch in the park"],["19:00","Birthday dinner 🎂"]]],
+["Jan 6","LA","Getty + Beverly Hills","",[
+["09:30","Getty Center (reserve ahead)"],["13:00","Lunch"],["15:00","Rodeo Drive, Beverly Hills sign"],["17:00","The Grove + Farmers Market"],["19:30","Dinner in West Hollywood"]]],
+["Jan 7","LA","Downtown + Pasadena","",[
+["09:30","Grand Central Market"],["11:00","The Broad (reserve free tickets), Disney Concert Hall, Arts District murals"],["14:00","Lunch at Philippe’s"],["15:30","Old Pasadena, Rose Bowl"],["19:00","Last dinner in LA, pack the car"]]],
+["Jan 8","SF","Coast road back to SF","LA → SF ~12 h with stops (~6 h by I-5)",[
+["07:00","Leave early. Check Hwy 1 status; backup is US-101"],["08:30","Santa Barbara breakfast"],["10:30","Hearst Castle area, elephant seals"],["12:30","Big Sur: Bixby Bridge, McWay Falls"],["15:30","Carmel, late lunch"],["17:00","US-101 north to SF, check in"]]],
+["Jan 9","SF","Last full day in SF 🌉","",[
+["09:30","Golden Gate Park, de Young tower"],["12:00","Haight-Ashbury"],["14:30","Mission murals, Dolores Park"],["17:00","Sunset at Twin Peaks"],["19:00","Farewell dinner, pack"]]],
+["Jan 10","SF","Flight home ✈️","City → SFO ~30 min",[
+["09:30","Slow breakfast, check out"],["12:30","Return the car"],["15:30","Arrive at SFO"],["19:25","Flight departs"]]]];
+const START=`<div class="hero"><div class="em">🌴🌉☀️🌊🎬</div><h1>California Dream Trip 2026</h1><p>San Francisco · Los Angeles</p><p><b>Dec 25 → Jan 10</b></p><p class="sm">Make memories ✨ Travel together ✈️</p></div>
+<h2>Moments to remember</h2><div class=card>
+<div class=mom><div class=e>🎄</div><div><b>Christmas · Dec 25</b><span>Landing in San Francisco</span></div></div>
+<div class=mom><div class=e>🎆</div><div><b>New Year’s Eve · Dec 31</b><span>Midnight over the Bay, San Francisco</span></div></div>
+<div class=mom><div class=e>🎂</div><div><b>Birthday · Jan 5</b><span>Theme park day in Los Angeles</span></div></div></div>
+<h2>The plan at a glance</h2><div class=card>
+<div class=seg><b>🌉 San Francisco · Dec 25 – Jan 1</b><span>Golden Gate · Alcatraz · Muir Woods · Silicon Valley · Napa · New Year’s Eve</span></div>
+<div class="seg RD"><b>🚗 Road trip · Jan 1</b><span>Monterey · Carmel · outlet shopping 🛍️</span></div>
+<div class="seg LA"><b>🌴 Los Angeles · Jan 1 – Jan 8</b><span>Beaches · Hollywood · Malibu · Birthday day 🎂 · Getty · Downtown</span></div>
+<div class=seg><b>🌉 Last days in San Francisco · Jan 8 – Jan 10</b><span>Big Sur coast road · last day in the city · flight home ✈️</span></div></div>
+<h2>Highlights</h2><div class=card><div class=chips><span>🌉 Golden Gate Bridge</span><span>⛓️ Alcatraz</span><span>🌲 Muir Woods</span><span>💻 Silicon Valley</span><span>🍷 Napa</span><span>🎆 NYE fireworks</span><span>🛍️ Outlet</span><span>🏖️ Venice + Santa Monica</span><span>🎬 Hollywood</span><span>🌊 Malibu</span><span>🎢 Theme park</span><span>🏛️ Getty</span><span>🌅 Big Sur</span></div></div>
+<div class=foot>Palm trees, sunsets and good memories 🌴☀️</div>`;
+const N=[
+["Sleep","Where to sleep",`<div class=card><b>San Francisco (both stays)</b><br>Hotel or apartment in <b>Nob Hill / Russian Hill / North Beach / Fisherman’s Wharf</b>: central, walkable, safe in the evening. Skip motels on Lombard Street and the Tenderloin edge near Union Square. Check parking, it is expensive in SF.</div>
+<div class=card><b>Los Angeles</b><br><b>Santa Monica</b> (beach, walkable) or <b>Culver City</b> (central, calm). Pasadena is good too but farther from the beach. Avoid cheap places around Downtown and Hollywood Blvd.</div>
+<div class=card><b>Last night</b><br>Stay in the city again, or Burlingame / San Mateo (~10 min from the airport).</div>`],
+["Tips","Weather + tips",`<div class=card><b>What to wear (layers)</b><ul><li>San Francisco: 7–15 °C, windy and damp. Light puffer + rain jacket</li><li>Los Angeles: 10–21 °C, sunny days, cool nights. Hoodie + light jacket</li></ul></div>
+<div class=card><b>Practical</b><ul><li>Book ahead: Alcatraz, Muir Woods, Getty, The Broad, theme park, NYE dinner</li><li>Many museums are closed on Mondays (Dec 28, Jan 4)</li><li>Never leave bags visible in a parked car</li><li>Download offline maps for the coast drives</li></ul></div>`]];
+const $=id=>document.getElementById(id),nav=$("nav"),v=$("v");
+const tab=[["Start","s",""],...D.map((d,i)=>[d[0],i,d[1]]),...N.map((n,i)=>[n[0],"n"+i,""])];
+function show(k){nav.innerHTML=tab.map(t=>`<button class="${t[2]} ${t[1]===k?"on":""}" data-k="${t[1]}">${t[0]}</button>`).join("");
+nav.querySelectorAll("button").forEach(b=>b.onclick=()=>show(b.dataset.k==="s"||b.dataset.k[0]==="n"?b.dataset.k:+b.dataset.k));
+if(k==="s")v.innerHTML=START;
+else if(typeof k==="number"){const d=D[k];
+v.innerHTML=`<div class=card><span class="tag ${d[1]}">${d[1]==="SF"?"San Francisco":"Los Angeles"}</span><b>${d[0]} · ${d[2]}</b>${d[3]?`<div class=dr>🚗 ${d[3]}</div>`:""}</div><div class=card>${d[4].map(r=>`<div class=row><span class=tm>${r[0]}</span><span>${r[1]}</span></div>`).join("")}</div>`}
+else v.innerHTML=N[+k.slice(1)][2];window.scrollTo(0,0)}
+show("s");
+</script></body></html>
